@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Информационные системы и программирование</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="hero">
+            <h1><i class="fas fa-code"></i> Информационные системы и программирование</h1>
+            <p>Откройте для себя мир технологий и инноваций</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="topics.html">Темы</a></li>
+                <li><a href="resources.html">Ресурсы</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="container">
+                <h2><i class="fas fa-envelope"></i> Свяжитесь с нами</h2>
+                <p>У вас есть вопросы или предложения? Мы всегда рады помочь!</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3><i class="fas fa-info-circle"></i> Контактная информация</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email:</strong>
+                                <p>info@isprog.ru</p>
+                                <p>support@isprog.ru</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Телефон:</strong>
+                                <p>+7 (123) 456-78-90</p>
+                                <p>+7 (123) 456-78-91</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Адрес:</strong>
+                                <p>г. Москва, ул. Технологическая, д. 1</p>
+                                <p>офис 101</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Часы работы:</strong>
+                                <p>Пн-Пт: 9:00 - 18:00</p>
+                                <p>Сб-Вс: 10:00 - 16:00</p>
+                            </div>
+                        </div>
+
+                        <h3><i class="fas fa-share-alt"></i> Социальные сети</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section">
+                        <h3><i class="fas fa-paper-plane"></i> Напишите нам</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Имя *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Тема</label>
+                                <input type="text" id="subject" name="subject">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Сообщение *</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane"></i> Отправить сообщение
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <h2><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>Как начать изучение программирования?</h4>
+                        <p>Начните с основ: выберите язык (Python рекомендуется для новичков), изучите базовые концепции и практикуйтесь регулярно.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Какие ресурсы вы рекомендуете?</h4>
+                        <p>Мы рекомендуем Coursera, edX, freeCodeCamp и официальную документацию. Подробный список доступен в разделе "Ресурсы".</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Предоставляете ли вы консультации?</h4>
+                        <p>Да, мы предлагаем индивидуальные консультации по программированию. Свяжитесь с нами для получения дополнительной информации.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Есть ли у вас курсы для детей?</h4>
+                        <p>Да, у нас есть специальные программы для детей и подростков, адаптированные под их возраст и уровень подготовки.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Как получить сертификат?</h4>
+                        <p>После успешного завершения курсов вы получаете сертификат, подтверждающий ваши навыки и знания.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Предоставляете ли вы стажировки?</h4>
+                        <p>Да, мы сотрудничаем с компаниями и предлагаем стажировки для наших лучших студентов.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <h2><i class="fas fa-map"></i> Как нас найти</h2>
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>Интерактивная карта будет добавлена здесь</p>
+                    <p>г. Москва, ул. Технологическая, д. 1</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Информационные системы и программирование</h3>
+                    <p>Ваш путь к знаниям в мире технологий</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="topics.html">Темы</a></li>
+                        <li><a href="resources.html">Ресурсы</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Свяжитесь с нами</h3>
+                    <p><i class="fas fa-envelope"></i> info@isprog.ru</p>
+                    <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Информационные системы и программирование. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

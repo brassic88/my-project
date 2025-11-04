@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информационные системы и программирование</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="hero">
+            <h1><i class="fas fa-code"></i> Информационные системы и программирование</h1>
+            <p>Откройте для себя мир технологий и инноваций</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="topics.html">Темы</a></li>
+                <li><a href="resources.html">Ресурсы</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro" class="hero-section">
+            <div class="container">
+                <h2><i class="fas fa-info-circle"></i> Введение</h2>
+                <p>Добро пожаловать на образовательный портал по информационным системам и программированию! Этот сайт создан студентом группы ИСиП-5-25 Карповым Даниилом Викторовичем как часть учебного проекта. Здесь вы найдете всесторонний обзор ключевых концепций IT, от базовых принципов до современных технологий. Независимо от вашего уровня подготовки, вы сможете найти полезную информацию, практические примеры и ресурсы для развития навыков в программировании.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <i class="fas fa-users"></i>
+                        <h3>1000+</h3>
+                        <p>Студентов</p>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-book"></i>
+                        <h3>50+</h3>
+                        <p>Учебных материалов</p>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-code-branch"></i>
+                        <h3>20+</h3>
+                        <p>Языков программирования</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="topics" class="topics-grid">
+            <div class="container">
+                <h2><i class="fas fa-brain"></i> Ключевые темы</h2>
+                <div class="topics-container">
+                    <div class="topic-card" id="databases">
+                        <i class="fas fa-database"></i>
+                        <h3>Базы данных</h3>
+                        <p>Базы данных - это организованные коллекции данных. Основные типы: реляционные (SQL), нереляционные (NoSQL). Они являются фундаментом современных информационных систем.</p>
+                        <button onclick="toggleContent('databases')">Подробнее</button>
+                        <div class="hidden">
+                            <p>Примеры: MySQL, PostgreSQL, MongoDB. SQL - язык для работы с реляционными БД. NoSQL - для больших данных и гибкой структуры.</p>
+                            <ul>
+                                <li>Нормализация данных</li>
+                                <li>Индексы и оптимизация</li>
+                                <li>Транзакции и ACID</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="topic-card" id="languages">
+                        <i class="fas fa-code"></i>
+                        <h3>Языки программирования</h3>
+                        <p>Языки программирования используются для написания программ. Популярные: Python, Java, JavaScript, C++, Go. Каждый имеет свои сильные стороны.</p>
+                        <button onclick="toggleContent('languages')">Подробнее</button>
+                        <div class="hidden">
+                            <p>Python - для анализа данных и AI. Java - для enterprise приложений. JavaScript - для веб-разработки. C++ - для системного программирования.</p>
+                            <ul>
+                                <li>Компиляторы vs интерпретаторы</li>
+                                <li>Объектно-ориентированное программирование</li>
+                                <li>Функциональное программирование</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="topic-card" id="algorithms">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Алгоритмы и структуры данных</h3>
+                        <p>Алгоритмы - это последовательность шагов для решения задач. Важны для эффективного программирования. Структуры данных организуют хранение информации.</p>
+                        <button onclick="toggleContent('algorithms')">Подробнее</button>
+                        <div class="hidden">
+                            <p>Примеры: сортировка (быстрая, слиянием), поиск (бинарный, хэш-таблицы), графовые алгоритмы (Дейкстра, Краскал).</p>
+                            <ul>
+                                <li>Временная и пространственная сложность</li>
+                                <li>Массивы, списки, деревья, графы</li>
+                                <li>Жадные алгоритмы, динамическое программирование</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="topic-card" id="webdev">
+                        <i class="fas fa-globe"></i>
+                        <h3>Веб-разработка</h3>
+                        <p>Создание веб-приложений с использованием HTML, CSS, JavaScript. Фронтенд и бэкенд разработка, фреймворки и инструменты.</p>
+                        <button onclick="toggleContent('webdev')">Подробнее</button>
+                        <div class="hidden">
+                            <p>HTML5, CSS3, ES6+. Фреймворки: React, Angular, Vue.js. Бэкенд: Node.js, Express, Django.</p>
+                            <ul>
+                                <li>Responsive design</li>
+                                <li>API и REST</li>
+                                <li>Безопасность веб-приложений</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="topic-card" id="ai">
+                        <i class="fas fa-robot"></i>
+                        <h3>Искусственный интеллект</h3>
+                        <p>Машинное обучение, нейронные сети, обработка естественного языка. Применение AI в различных областях.</p>
+                        <button onclick="toggleContent('ai')">Подробнее</button>
+                        <div class="hidden">
+                            <p>TensorFlow, PyTorch, scikit-learn. Классификация, регрессия, кластеризация. NLP с BERT, GPT.</p>
+                            <ul>
+                                <li>Обучение с учителем и без</li>
+                                <li>Глубокое обучение</li>
+                                <li>Этика AI</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="topic-card" id="security">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Кибербезопасность</h3>
+                        <p>Защита информационных систем от угроз. Криптография, этичное хакинг, стандарты безопасности.</p>
+                        <button onclick="toggleContent('security')">Подробнее</button>
+                        <div class="hidden">
+                            <p>Шифрование, аутентификация, firewall. OWASP, GDPR. Этичный хакинг и пентестинг.</p>
+                            <ul>
+                                <li>Криптографические алгоритмы</li>
+                                <li>Управление доступом</li>
+                                <li>Анализ уязвимостей</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" class="quiz-section">
+            <div class="container">
+                <h2><i class="fas fa-question-circle"></i> Тест знаний</h2>
+                <div id="quiz-container">
+                    <div id="question">Вопрос 1: Что такое SQL?</div>
+                    <button class="quiz-button" onclick="answerQuiz('a')">a) Язык запросов к базам данных</button>
+                    <button class="quiz-button" onclick="answerQuiz('b')">b) Язык разметки</button>
+                    <button class="quiz-button" onclick="answerQuiz('c')">c) Операционная система</button>
+                    <div id="result"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news-section">
+            <div class="container">
+                <h2><i class="fas fa-newspaper"></i> Новости и тренды</h2>
+                <div class="news-grid">
+                    <div class="news-item">
+                        <h3>Python 3.11: Новые возможности</h3>
+                        <p>Выпущена новая версия Python с улучшенной производительностью и новыми синтаксическими конструкциями.</p>
+                        <a href="#" class="read-more">Читать далее</a>
+                    </div>
+                    <div class="news-item">
+                        <h3>Квантовые компьютеры: Будущее вычислений</h3>
+                        <p>Прогресс в квантовых технологиях обещает революцию в криптографии и оптимизации.</p>
+                        <a href="#" class="read-more">Читать далее</a>
+                    </div>
+                    <div class="news-item">
+                        <h3>Web3 и блокчейн технологии</h3>
+                        <p>Децентрализованные приложения и смарт-контракты меняют подход к разработке ПО.</p>
+                        <a href="#" class="read-more">Читать далее</a>
+                    </div>
+                    <div class="news-item">
+                        <h3>Искусственный интеллект в образовании</h3>
+                        <p>AI-системы помогают персонализировать обучение и создавать интерактивные учебные материалы.</p>
+                        <a href="#" class="read-more">Читать далее</a>
+                    </div>
+                    <div class="news-item">
+                        <h3>Курс по машинному обучению</h3>
+                        <p>Новые материалы по основам ML, включая практические задания и примеры кода.</p>
+                        <a href="#" class="read-more">Читать далее</a>
+                    </div>
+                    <div class="news-item">
+                        <h3>Обновление раздела веб-разработки</h3>
+                        <p>Добавлены современные фреймворки и лучшие практики разработки веб-приложений.</p>
+                        <a href="#" class="read-more">Читать далее</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2><i class="fas fa-comments"></i> Отзывы студентов</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Отличный сайт! Очень помог в изучении основ программирования. Материалы структурированы и понятны."</p>
+                            <div class="testimonial-author">
+                                <i class="fas fa-user-circle"></i>
+                                <span>Александр М., студент 2 курса</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Курс по алгоритмам просто спас меня перед экзаменом. Спасибо за качественные объяснения!"</p>
+                            <div class="testimonial-author">
+                                <i class="fas fa-user-circle"></i>
+                                <span>Мария К., студентка 3 курса</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Интерактивные тесты - это гениально! Можно проверить свои знания в игровой форме."</p>
+                            <div class="testimonial-author">
+                                <i class="fas fa-user-circle"></i>
+                                <span>Дмитрий П., аспирант</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Информационные системы и программирование</h3>
+                    <p>Ваш путь к знаниям в мире технологий</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="topics.html">Темы</a></li>
+                        <li><a href="resources.html">Ресурсы</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Свяжитесь с нами</h3>
+                    <p><i class="fas fa-envelope"></i> info@isprog.ru</p>
+                    <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Информационные системы и программирование. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
